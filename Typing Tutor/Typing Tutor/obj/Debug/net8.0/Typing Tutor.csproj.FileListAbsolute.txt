@@ -1,0 +1,14 @@
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\bin\Debug\net8.0\Typing Tutor.exe
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\bin\Debug\net8.0\Typing Tutor.deps.json
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\bin\Debug\net8.0\Typing Tutor.runtimeconfig.json
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\bin\Debug\net8.0\Typing Tutor.dll
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\bin\Debug\net8.0\Typing Tutor.pdb
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\obj\Debug\net8.0\Typing Tutor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\obj\Debug\net8.0\Typing Tutor.AssemblyInfoInputs.cache
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\obj\Debug\net8.0\Typing Tutor.AssemblyInfo.cs
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\obj\Debug\net8.0\Typing Tutor.csproj.CoreCompileInputs.cache
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\obj\Debug\net8.0\Typing Tutor.dll
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\obj\Debug\net8.0\refint\Typing Tutor.dll
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\obj\Debug\net8.0\Typing Tutor.pdb
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\obj\Debug\net8.0\Typing Tutor.genruntimeconfig.cache
+C:\Users\DANISH LAPTOP\source\repos\Typing Tutor\Typing Tutor\obj\Debug\net8.0\ref\Typing Tutor.dll
